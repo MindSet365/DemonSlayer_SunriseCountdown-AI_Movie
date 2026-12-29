@@ -1,6 +1,5 @@
 # Git LFS — arquivos grandes
 *.zip filter=lfs diff=lfs merge=lfs -text
-
 # Opcional: rastrear outros tipos grandes que você venha a adicionar
 *.mp4 filter=lfs diff=lfs merge=lfs -text
 *.mov filter=lfs diff=lfs merge=lfs -text
