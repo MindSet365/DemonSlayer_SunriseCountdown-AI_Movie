@@ -2,11 +2,28 @@
 
 A fan-made tribute video and production case study. Unofficial. Not affiliated with the original rights holders.
 
-**Creator:** @Ezjie2 (Ezjie)  
-- X profile: https://x.com/Ezjie2  
-- Original post: https://x.com/Ezjie2/status/2136947595197214846?s=46  
+**Creator:** @Ezjie2 (Ezjie)
+- X profile: https://x.com/Ezjie2
+- Original post: https://x.com/Ezjie2/status/2136947595197214846?s=46
 
 > Your work will be eternalized on the internet.
+
+## Download
+
+The large media files are **not stored directly in this repository** (they exceed Git LFS hosting limits). They are distributed as **Release assets**.
+
+**Step-by-step:**
+
+1. Open the Releases page:
+   https://github.com/MindSet365/DemonSlayer_SunriseCountdown-AI_Movie/releases
+2. Pick the latest release.
+3. Under **Assets**, download one of:
+   - `ds-sc.zip` — the full project archive (7z/zip bundle, ~800 MB)
+   - `DemonSlayer_SunriseCountdown(AI).webm` — the video file only (~800 MB)
+4. Extract `ds-sc.zip` (7-Zip recommended) or play the `.webm` directly in a modern browser (VLC, Chrome, Edge, Firefox).
+5. (Optional) Verify the download against the checksums listed in the release notes.
+
+> If a release asset is missing or the link is broken, open an issue and I will re-upload it.
 
 ## 1. The Creator's Point — @Ezjie2
 
